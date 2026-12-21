@@ -47,11 +47,11 @@ Configuração do projeto no Cloudflare Pages (uma vez só):
    Como o domínio já está na Cloudflare, o DNS é ajustado automaticamente. Se o domínio já estiver
    ligado a outro projeto Pages, remova-o de lá primeiro (é isso que faz a troca sem mudar o endereço).
 
-## Prévia no GitHub Pages
+## Prévias
 
-Enquanto o Cloudflare não é trocado, cada push na `main` publica uma prévia em
-https://rdo-adan.github.io/portella-site/ (workflow `.github/workflows/pages.yml`).
-A prévia não é indexada pelo Google e não dispara GA4/Ads/Pixel (o rastreamento só liga no domínio oficial).
+O repositório é privado. Para ver mudanças antes de publicar, use o servidor local acima.
+Depois de ligado ao Cloudflare Pages, cada branch diferente de `main` ganha um endereço de prévia
+próprio (`<branch>.<projeto>.pages.dev`), que não dispara GA4/Ads/Pixel (o rastreamento só liga no domínio oficial).
 
 ## Regras de conteúdo
 
