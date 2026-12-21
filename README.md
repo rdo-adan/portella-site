@@ -47,6 +47,12 @@ Configuração do projeto no Cloudflare Pages (uma vez só):
    Como o domínio já está na Cloudflare, o DNS é ajustado automaticamente. Se o domínio já estiver
    ligado a outro projeto Pages, remova-o de lá primeiro (é isso que faz a troca sem mudar o endereço).
 
+## Prévia no GitHub Pages
+
+Enquanto o Cloudflare não é trocado, cada push na `main` publica uma prévia em
+https://rdo-adan.github.io/portella-site/ (workflow `.github/workflows/pages.yml`).
+A prévia não é indexada pelo Google e não dispara GA4/Ads/Pixel (o rastreamento só liga no domínio oficial).
+
 ## Regras de conteúdo
 
 Site de advocacia: todo texto deve respeitar o Código de Ética da OAB e o **Provimento nº 205/2021**

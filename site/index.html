@@ -20,11 +20,11 @@
 <meta name="facebook-domain-verification" content="nztm63rncnxv7h32kjt4sbvb70w3xj">
 
 <!-- ================= Rastreamento: Google Analytics 4 + Google Ads + Meta Pixel =================
-     As bibliotecas só carregam no domínio publicado. Em localhost/arquivo local os eventos ficam
-     apenas na fila (dataLayer / fbq.queue), para testes não sujarem os dados.
+     As bibliotecas só carregam no domínio oficial (portellanevesadvocacia.com.br). Em localhost,
+     arquivo local ou prévias (GitHub Pages, *.pages.dev) os eventos ficam apenas na fila (dataLayer / fbq.queue), para testes não sujarem os dados.
      Para depurar localmente com Tag Assistant / Meta Pixel Helper: abra com ?rastreio=on -->
 <script>
-  window.PN_RASTREIO = (location.protocol !== 'file:' && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname))
+  window.PN_RASTREIO = /(^|\.)portellanevesadvocacia\.com\.br$/.test(location.hostname)
     || /[?&]rastreio=on\b/.test(location.search);
 
   /* Google tag (gtag.js) — GA4 G-BR859MDMML + Google Ads AW-18438890219 */
@@ -66,7 +66,7 @@
 <link rel="preload" href="/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v= força navegadores com cache a buscar a versão nova; troque a data a cada publicação -->
-<link rel="stylesheet" href="/css/style.css?v=20261221-1">
+<link rel="stylesheet" href="/css/style.css?v=20261221-2">
 
 <script type="application/ld+json">
 {
@@ -605,6 +605,6 @@
   </div>
 </dialog>
 
-<script src="/js/main.js?v=20261221-1" defer></script>
+<script src="/js/main.js?v=20261221-2" defer></script>
 </body>
 </html>

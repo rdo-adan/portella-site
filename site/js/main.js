@@ -468,13 +468,17 @@
   /* ---------- Páginas de seção ----------
      /recuperacao-de-credito/, /escritorio/ etc. usam o mesmo conteúdo da home.
      Ao abrir uma delas (pelo menu, Google ou anúncio), leva o visitante direto à seção certa. */
-  var secaoDaPagina = {
+  var secoes = {
     '/inadimplencia/': 'atuacao',
     '/recuperacao-de-credito/': 'recuperacao',
     '/assessoria-preventiva/': 'preventivo',
     '/formatos-de-atuacao/': 'formatos',
     '/escritorio/': 'escritorio'
-  }[location.pathname];
+  };
+  /* endsWith: funciona também em prévias publicadas numa subpasta (ex.: GitHub Pages) */
+  var secaoDaPagina = Object.keys(secoes).filter(function (k) {
+    return location.pathname.slice(-k.length) === k;
+  }).map(function (k) { return secoes[k]; })[0];
   if (secaoDaPagina && !location.hash) {
     var alvo = document.getElementById(secaoDaPagina);
     if (alvo) {
