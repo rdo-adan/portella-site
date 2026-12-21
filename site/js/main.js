@@ -464,4 +464,22 @@
   /* ---------- Ano ---------- */
   var ano = $('[data-ano]');
   if (ano) ano.textContent = new Date().getFullYear();
+
+  /* ---------- Páginas de seção ----------
+     /recuperacao-de-credito/, /escritorio/ etc. usam o mesmo conteúdo da home.
+     Ao abrir uma delas (pelo menu, Google ou anúncio), leva o visitante direto à seção certa. */
+  var secaoDaPagina = {
+    '/inadimplencia/': 'atuacao',
+    '/recuperacao-de-credito/': 'recuperacao',
+    '/assessoria-preventiva/': 'preventivo',
+    '/formatos-de-atuacao/': 'formatos',
+    '/escritorio/': 'escritorio'
+  }[location.pathname];
+  if (secaoDaPagina && !location.hash) {
+    var alvo = document.getElementById(secaoDaPagina);
+    if (alvo) {
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      alvo.scrollIntoView({ block: 'start' });
+    }
+  }
 })();
