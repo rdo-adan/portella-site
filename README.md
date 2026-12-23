@@ -9,8 +9,8 @@ Hospedagem: **Cloudflare Pages**. Todo o site publicado fica na pasta `site/`.
 site/
 ├── index.html                 página inicial
 ├── inadimplencia/ recuperacao-de-credito/ assessoria-preventiva/
-│   formatos-de-atuacao/ escritorio/   páginas de seção (mesmo conteúdo da home,
-│                                      com título/descrição próprios; abrem já na seção certa)
+│   formatos-de-atuacao/ escritorio/   páginas de serviço, geradas por ferramentas/gerar-paginas.py
+│                                      a partir de paginas/<nome>.html + partes da home
 ├── 404.html                   página "não encontrada"
 ├── css/style.css              estilos (inclui as fontes auto-hospedadas no topo)
 ├── js/main.js                 menu, formulário → WhatsApp, rastreamento (GA4, Google Ads, Meta Pixel)

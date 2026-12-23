@@ -66,7 +66,7 @@
 <link rel="preload" href="/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v= força navegadores com cache a buscar a versão nova; troque a data a cada publicação -->
-<link rel="stylesheet" href="/css/style.css?v=20261223-2">
+<link rel="stylesheet" href="/css/style.css?v=20261223-4">
 
 <script type="application/ld+json">
 {
@@ -86,6 +86,9 @@
   }
 }
 </script>
+<!-- migalhas-ld -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://portellanevesadvocacia.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Formatos de atuação", "item": "https://portellanevesadvocacia.com.br/formatos-de-atuacao/"}]}</script>
+<!-- /migalhas-ld -->
 </head>
 <body>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1767541441037541&amp;ev=PageView&amp;noscript=1"></noscript>
@@ -140,7 +143,7 @@
     <nav class="nav" aria-label="Seções">
       <a href="/recuperacao-de-credito/">Recuperação de crédito</a>
       <a href="/assessoria-preventiva/">Preventivo</a>
-      <a href="/formatos-de-atuacao/">Formatos</a>
+      <a href="/formatos-de-atuacao/" class="is-ativo" aria-current="page">Formatos</a>
       <a href="/escritorio/">O escritório</a>
     </nav>
 
@@ -159,7 +162,7 @@
     <a href="/inadimplencia/"><small>01</small>Inadimplência</a>
     <a href="/recuperacao-de-credito/"><small>02</small>Recuperação de crédito</a>
     <a href="/assessoria-preventiva/"><small>03</small>Assessoria preventiva</a>
-    <a href="/formatos-de-atuacao/"><small>04</small>Formatos de atuação</a>
+    <a href="/formatos-de-atuacao/" class="is-ativo" aria-current="page"><small>04</small>Formatos de atuação</a>
     <a href="/escritorio/"><small>05</small>O escritório</a>
     <a href="#duvidas"><small>06</small>Dúvidas frequentes</a>
     <a href="#contato"><small>07</small>Contato</a>
@@ -171,201 +174,33 @@
 </div>
 
 <main id="conteudo">
-
-<!-- ============ DOBRA 1 · HERO ============ -->
-<section class="hero sec--escuro" id="inicio" aria-labelledby="h-hero">
-  <div class="hero__teto" aria-hidden="true"></div>
-  <div class="hero__luzes" aria-hidden="true">
-    <span class="foco"></span><span class="foco"></span><span class="foco"></span>
-    <svg class="placa" viewBox="774.72 431.34 178.56 217.31">
-      <path class="m-p" fill="#BAAC8E" d="M889.83 431.34L805.31 431.34L805.31 432.12C813.05 432.12 820.19 436.19 820.57 449.38L820.59 629.6C820.59 634.1 819.3 638.35 816.1 641.55C812.92 644.74 808.67 646.51 804.14 646.51L786.21 646.5L786.2 648.64L809.65 648.62C820.53 648.57 829.35 639.71 829.35 628.85L829.41 526.78L829.46 434.13L889.83 434.34C905.53 434.34 918.81 439.68 928.27 449.77C936.96 459.09 941.75 471.87 941.75 485.78C941.75 499.63 937.01 512.39 928.38 521.7C918.93 531.86 905.61 537.23 889.830 537.23L871.36 537.23L872.5 539.95L889.83 539.95C933.64 539.95 953.28 512.76 953.28 485.78C953.28 458.68 933.64 431.34 889.83 431.34"/>
-      <path class="m-n m-n1" fill="currentColor" d="M940.06 542.65L940.04 542.67L940.04 542.41L936.48 544.74L936.48 636.33L838.97 522.77L838.97 537.46L934.43 648.65L940.04 648.65L940.04 648.64L940.06 648.64L940.06 542.65"/>
-      <path class="m-n m-n2" fill="currentColor" d="M789.97 480.42L811.63 505.65L811.63 490.94L790.76 466.63L774.72 466.63C782.41 468.21 786.42 473.65 786.42 482.55L786.21 646.5L789.97 646.5L789.97 480.42"/>
-    </svg>
-  </div>
-  <div class="hero__piso" aria-hidden="true"></div>
-
-  <div class="wrap hero__in">
-    <div class="hero__txt">
-      <p class="sobre h-a1"><span>Advocacia condominial <i>·</i> Belém/PA</span></p>
-      <h1 id="h-hero" class="h-a2">Advocacia com atuação condominial para uma gestão mais <em>segura e&nbsp;estruturada.</em></h1>
-      <p class="hero__sub h-a3">Cobrança e recuperação de crédito, assessoria jurídica preventiva e atuação em situações de inadimplência.</p>
-      <div class="hero__cta h-a4" role="group" aria-label="Por onde começar">
-        <a class="btn btn--areia" href="#recuperacao">Tenho valores em atraso <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <a class="btn btn--linha" href="#preventivo">Quero prevenir problemas</a>
-      </div>
-      <p class="hero__nota h-a5">Atuação extrajudicial e judicial, conforme a necessidade de cada caso.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ DOBRA 2 · IMPACTO ============ -->
-<section class="sec sec--claro impacto" id="atuacao" aria-labelledby="h-impacto">
-  <div class="wrap">
-    <p class="sobre rv"><b>01</b> Inadimplência</p>
-    <h2 id="h-impacto" class="impacto__h rv">Quando a inadimplência aumenta, o impacto pode ir <em>além do caixa.</em></h2>
-
-    <div class="impacto__grid">
-      <figure class="predio rv" data-io>
-        <svg viewBox="0 0 300 400" role="img" aria-label="Ilustração de um edifício residencial com algumas unidades destacadas">
-          <defs>
-            <pattern id="janela" x="80" y="64" width="38" height="32" patternUnits="userSpaceOnUse">
-              <rect x=".5" y=".5" width="25" height="19" fill="none" stroke="currentColor" stroke-width="1"/>
-            </pattern>
-          </defs>
-          <g class="predio__linhas" fill="none" stroke="currentColor" stroke-width="1">
-            <path d="M14 380.5h272"/>
-            <rect x="60.5" y="40.5" width="179" height="340"/>
-            <path d="M50 40.5h200M55 34.5h190"/>
-            <rect x="118.5" y="18.5" width="44" height="16"/>
-            <path d="M60.5 352.5h179"/>
-            <rect x="132.5" y="356.5" width="35" height="24"/>
-            <path d="M150 356.5v24M126 356.5h48"/>
-            <path d="M24 380.5a13 13 0 0 1 26 0M250 380.5a11 11 0 0 1 22 0"/>
-          </g>
-          <rect class="predio__jan" x="80" y="64" width="152" height="288" fill="url(#janela)"/>
-          <g class="predio__abertas">
-            <rect style="--i:0" x="156.5" y="64.5" width="25" height="19"/>
-            <rect style="--i:1" x="80.5" y="128.5" width="25" height="19"/>
-            <rect style="--i:2" x="194.5" y="160.5" width="25" height="19"/>
-            <rect style="--i:3" x="118.5" y="224.5" width="25" height="19"/>
-            <rect style="--i:4" x="156.5" y="256.5" width="25" height="19"/>
-            <rect style="--i:5" x="80.5" y="288.5" width="25" height="19"/>
-          </g>
-        </svg>
-        <figcaption><i aria-hidden="true"></i>Unidades com valores em aberto</figcaption>
-      </figure>
-
-      <div class="impacto__txt">
-        <p class="lead rv">A arrecadação é parte essencial do funcionamento do condomínio. Quando valores permanecem em aberto, planejamento, compromissos e decisões da gestão também podem ser afetados.</p>
-        <p class="destaque rv">Por isso, a recuperação de crédito não precisa ser tratada apenas como uma cobrança isolada.</p>
-        <p class="rv">Ela pode fazer parte de uma atuação jurídica organizada, considerando o contexto da dívida, o tempo de inadimplência e os caminhos aplicáveis a cada situação.</p>
+<section class="pg-topo" aria-labelledby="h-pg">
+  <div class="wrap pg-topo__in">
+    <div class="pg-topo__txt">
+      <nav class="migalhas h-a1" aria-label="Você está em"><a href="/">Início</a><span aria-hidden="true">/</span><span aria-current="page">Formatos de atuação</span></nav>
+      <p class="sobre h-a1">Formatos de atuação</p>
+      <h1 id="h-pg" class="h-a2">Uma demanda específica ou <em>acompanhamento contínuo.</em></h1>
+      <p class="pg-topo__sub h-a3">Dois formatos para necessidades diferentes, que também podem se complementar ao longo do tempo.</p>
+      <div class="hero__cta h-a4">
+        <a class="btn btn--areia" href="#contato" data-topic="Formatos de atuação">Solicitar contato <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--linha" href="#comparar">Comparar os formatos</a>
       </div>
     </div>
-
-    <p class="frase frase--gestao rv">Recuperar crédito também é uma questão de <em>gestão.</em></p>
-  </div>
-</section>
-
-<!-- ============ DOBRA 3 · RECUPERAÇÃO DE CRÉDITO ============ -->
-<section class="sec sec--escuro recup" id="recuperacao" aria-labelledby="h-recup">
-  <div class="wrap">
-    <div class="recup__cab">
-      <p class="sobre rv"><b>02</b> Recuperação de crédito</p>
-      <h2 id="h-recup" class="rv">Nem toda cobrança precisa começar <em>em um processo.</em></h2>
-      <p class="lead rv">A recuperação de taxas condominiais e outros valores em atraso pode envolver diferentes etapas.</p>
-    </div>
-
-    <div class="fluxo" data-stagger=".3">
-      <article class="etapa etapa--1 rv">
-        <span class="etapa__n" aria-hidden="true">I</span>
-        <p class="etapa__tag">Antes da judicialização</p>
-        <h3>Atuação extrajudicial</h3>
-        <p>Análise da situação, organização da cobrança e condução das medidas cabíveis antes da judicialização, conforme as particularidades de cada caso.</p>
-      </article>
-
-      <div class="fluxo__elo rv">
-        <span class="fluxo__rot">quando necessário</span>
-        <span class="fluxo__traco" aria-hidden="true"></span>
-      </div>
-
-      <article class="etapa etapa--2 rv">
-        <span class="etapa__n" aria-hidden="true">II</span>
-        <p class="etapa__tag">Via judicial</p>
-        <h3>Atuação judicial</h3>
-        <p>Quando a via judicial se mostra necessária, a demanda passa a ser conduzida de acordo com o contexto jurídico e documental do débito.</p>
-      </article>
-    </div>
-
-    <div class="passos" data-passos>
-      <h3 class="passos__tit rv">Como a cobrança costuma avançar</h3>
-      <p class="passos__nota rv">Um roteiro geral. A ordem e as etapas usadas variam conforme cada débito.</p>
-      <ol class="passos__lista">
-        <li class="passo" data-fase="I">
-          <p class="passo__fase">Extrajudicial</p>
-          <h4>Levantamento do débito</h4>
-          <p>Conferência dos valores em aberto, da convenção e das atas que fixaram as contribuições.</p>
-        </li>
-        <li class="passo" data-fase="I">
-          <p class="passo__fase">Extrajudicial</p>
-          <h4>Notificação do condômino</h4>
-          <p>Comunicação formal do débito, com prazo para regularização ou contato.</p>
-        </li>
-        <li class="passo" data-fase="I">
-          <p class="passo__fase">Extrajudicial</p>
-          <h4>Tentativa de acordo</h4>
-          <p>Negociação dentro dos limites aprovados pelo condomínio, formalizada por escrito.</p>
-        </li>
-        <li class="passo" data-fase="II">
-          <p class="passo__fase">Judicial</p>
-          <h4>Ação de execução</h4>
-          <p>Sem acordo, as contribuições condominiais comprovadas podem ser cobradas por execução (CPC, art. 784, X).</p>
-        </li>
-        <li class="passo" data-fase="II">
-          <p class="passo__fase">Judicial</p>
-          <h4>Acompanhamento até o fim</h4>
-          <p>Condução do processo e informação periódica à gestão sobre cada andamento.</p>
-        </li>
+    <nav class="indice h-a5" aria-label="Nesta página">
+      <p>Nesta página</p>
+      <ol>
+        <li><a href="#formatos">Formatos de atuação</a></li>
+        <li><a href="#comparar">Comparação</a></li>
+        <li><a href="#duvidas">Dúvidas frequentes</a></li>
+        <li><a href="#contato">Contato</a></li>
       </ol>
-    </div>
-
-    <p class="frase rv">O caminho depende da situação concreta — <em>não de uma fórmula única.</em></p>
-    <div class="sec__cta rv">
-      <a class="link-seta" href="#contato" data-topic="Recuperação de crédito">Conheça a atuação em recuperação de crédito <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
+    </nav>
   </div>
 </section>
 
-<!-- ============ DOBRA 4 · PREVENTIVO ============ -->
-<section class="sec sec--claro prev" id="preventivo" aria-labelledby="h-prev">
-  <div class="wrap prev__grid">
-    <figure class="prev__foto rv">
-      <picture><source srcset="/assets/foto-retrato.webp" type="image/webp"><img src="/assets/foto-retrato.jpg" alt="Mãos assinando um documento sobre a mesa" width="1121" height="1400" loading="lazy" decoding="async"></picture>
-    </figure>
-
-    <div class="prev__txt">
-      <p class="sobre rv"><b>03</b> Assessoria preventiva</p>
-      <h2 id="h-prev" class="rv">O jurídico do condomínio não precisa entrar <em>somente depois do problema.</em></h2>
-      <p class="lead rv">Muitas situações da rotina condominial começam pequenas: uma notificação, uma decisão administrativa, um conflito entre moradores ou uma dúvida sobre como formalizar determinado procedimento.</p>
-      <p class="rv">O acompanhamento jurídico recorrente permite analisar essas situações enquanto elas ainda fazem parte da rotina da gestão.</p>
-
-      <h3 class="frentes__tit rv">Frentes de apoio</h3>
-      <ul class="frentes" data-stagger=".09">
-        <li class="frente rv">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.1"><path d="M3.5 6.5h17v11h-17z"/><path d="m3.5 7 8.5 6.2L20.5 7"/></g></svg>
-          <h4>Notificações e contranotificações</h4>
-          <p>Apoio na formalização de comunicações e procedimentos.</p>
-        </li>
-        <li class="frente rv">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.1"><path d="M3.5 4.5h11v7.5H8l-4.5 3.2z"/><path d="M10 14.5v1.5h6.5l4 3.2V9.5h-3.5"/></g></svg>
-          <h4>Conflitos condominiais</h4>
-          <p>Análise jurídica de situações que surgem entre gestão, moradores e demais envolvidos.</p>
-        </li>
-        <li class="frente rv">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.1"><path d="M3 20.5h18M5 20.5V10M9.7 20.5V10M14.3 20.5V10M19 20.5V10M2.5 10 12 4l9.5 6z"/></g></svg>
-          <h4>Questões administrativas</h4>
-          <p>Orientação jurídica em decisões e procedimentos ligados ao dia a dia do condomínio.</p>
-        </li>
-        <li class="frente rv">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.1"><path d="M6 3.5h12v17l-3-2-3 2-3-2-3 2z"/><path d="M9 8.5h6M9 12h6M9 15.5h3.5"/></g></svg>
-          <h4>Cobranças</h4>
-          <p>Integração entre acompanhamento preventivo e recuperação de crédito.</p>
-        </li>
-      </ul>
-    </div>
-  </div>
-  <div class="wrap">
-    <p class="frase rv">Antes de apagar o incêndio, existe a possibilidade de <em>prevenir.</em></p>
-    <div class="sec__cta rv">
-      <a class="link-seta" href="#contato" data-topic="Assessoria preventiva">Conversar sobre assessoria preventiva <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ DOBRA 5 · FORMATOS ============ -->
 <section class="sec sec--areia formatos" id="formatos" aria-labelledby="h-fmt">
   <div class="wrap">
-    <p class="sobre rv"><b>04</b> Formatos de atuação</p>
+    <p class="sobre rv">Formatos de atuação</p>
     <h2 id="h-fmt" class="formatos__h rv">Cobrança pontual e acompanhamento jurídico contínuo atendem <em>necessidades diferentes.</em></h2>
 
     <div class="fmt" data-stagger=".15">
@@ -401,88 +236,50 @@
   </div>
 </section>
 
-<!-- ============ DOBRA 6 · O ESCRITÓRIO ============ -->
-<section class="sec sec--escuro esc" id="escritorio" aria-labelledby="h-esc">
+<section class="sec sec--claro bloco" id="comparar" aria-labelledby="h-cmp">
   <div class="wrap">
-    <div class="esc__grid">
-      <div class="esc__txt">
-        <p class="sobre rv"><b>05</b> O escritório</p>
-        <h2 id="h-esc" class="rv">Experiência construída <em>na rotina</em> da advocacia condominial.</h2>
-        <p class="lead rv">A Portella Neves Advocacia possui cerca de 11 anos de atuação, e a área condominial passou gradualmente a ocupar uma posição central no trabalho desenvolvido pelo escritório.</p>
-        <p class="rv">Ao longo dessa atuação, o escritório passou a lidar com demandas que fazem parte da realidade de síndicos e condomínios: inadimplência, cobranças, notificações, conflitos e questões administrativas.</p>
+    <p class="sobre rv">Comparação</p>
+    <h2 id="h-cmp" class="rv">Lado a lado.</h2>
+    <div class="cmp rv" role="table" aria-label="Comparação entre os formatos de atuação">
+      <div class="cmp__lin cmp__cab" role="row">
+        <span role="columnheader"></span>
+        <span role="columnheader">Demanda pontual</span>
+        <span role="columnheader">Assessoria recorrente</span>
       </div>
-
-      <!-- o "11" é destaque visual; a informação já está no parágrafo acima, por isso aria-hidden -->
-      <figure class="esc__foto rv">
-        <picture><source srcset="/assets/felipe-portella-neves.webp" type="image/webp"><img src="/assets/felipe-portella-neves.jpg" alt="Felipe Portella Neves, advogado responsável pelo escritório" width="1000" height="1167" loading="lazy" decoding="async"></picture>
-        <p class="anos" aria-hidden="true">
-          <span>cerca de</span>
-          <b>11</b>
-          <span>anos de atuação</span>
-        </p>
-      </figure>
+      <div class="cmp__lin" role="row">
+        <span role="rowheader">Indicada para</span>
+        <span role="cell">Uma situação específica, como a cobrança de determinadas unidades.</span>
+        <span role="cell">Condomínios que querem orientação jurídica frequente na rotina da gestão.</span>
+      </div>
+      <div class="cmp__lin" role="row">
+        <span role="rowheader">Como começa</span>
+        <span role="cell">Análise da demanda e dos documentos relacionados a ela.</span>
+        <span role="cell">Conversa sobre a rotina do condomínio e definição do escopo.</span>
+      </div>
+      <div class="cmp__lin" role="row">
+        <span role="rowheader">Duração</span>
+        <span role="cell">Até a conclusão da demanda.</span>
+        <span role="cell">Contínua, enquanto fizer sentido para a gestão.</span>
+      </div>
+      <div class="cmp__lin" role="row">
+        <span role="rowheader">Exemplos</span>
+        <span role="cell">Cobrança de cotas em atraso, notificação específica, um conflito pontual.</span>
+        <span role="cell">Assembleias, contratos, notificações, conflitos e cobranças ao longo do ano.</span>
+      </div>
     </div>
-
-    <ul class="difs" data-stagger=".12">
-      <li class="dif rv">
-        <span class="dif__n" aria-hidden="true">i.</span>
-        <h3>Experiência prática com demandas condominiais</h3>
-        <p>Conhecimento construído a partir da atuação recorrente na área.</p>
-      </li>
-      <li class="dif rv">
-        <span class="dif__n" aria-hidden="true">ii.</span>
-        <h3>Proximidade com a gestão</h3>
-        <p>Acompanhamento das situações que fazem parte do dia a dia do condomínio.</p>
-      </li>
-      <li class="dif rv">
-        <span class="dif__n" aria-hidden="true">iii.</span>
-        <h3>Prevenção e cobrança em uma mesma visão jurídica</h3>
-        <p>Atuação que não se limita à solução de uma demanda isolada.</p>
-      </li>
-    </ul>
-
-    <div class="assina rv">
-      <svg class="assina__mono" aria-hidden="true"><use href="#pn-mono"/></svg>
-      <svg class="assina__word" role="img" aria-label="Portella Neves"><use href="#pn-word"/></svg>
-      <span class="assina__sub">Advocacia</span>
-      <p class="assina__lema">Advocacia com atuação condominial.</p>
-    </div>
-    <div class="sec__cta rv">
-      <a class="btn btn--linha" href="#contato">Falar com o escritório <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
+    <p class="bloco__nota rv">Valores e condições são tratados diretamente com o escritório, conforme a necessidade de cada condomínio.</p>
   </div>
 </section>
 
-<!-- ============ DOBRA 7 · DÚVIDAS FREQUENTES ============ -->
 <section class="sec sec--areia duvidas" id="duvidas" aria-labelledby="h-duvidas">
   <div class="wrap duvidas__grid">
     <div class="duvidas__cab">
-      <p class="sobre rv"><b>06</b> Dúvidas frequentes</p>
+      <p class="sobre rv">Dúvidas frequentes</p>
       <h2 id="h-duvidas" class="rv">Perguntas comuns de síndicos e <em>administradoras.</em></h2>
       <p class="rv">Respostas gerais, de caráter informativo. A análise de cada situação depende dos documentos do condomínio.</p>
       <a class="link-seta rv" href="#contato" data-topic="Dúvida jurídica">Enviar uma dúvida específica <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
     <div class="duvidas__lista rv">
-        <details class="duvida" name="duvidas">
-          <summary><span>Quais encargos podem ser cobrados sobre a taxa em atraso?</span><i aria-hidden="true"></i></summary>
-          <div class="duvida__r"><p>O Código Civil (art. 1.336, § 1º) permite multa de até 2% sobre o débito e juros de mora previstos na convenção ou, se ela for omissa, de 1% ao mês, além da correção monetária. Os percentuais aplicáveis dependem do que a convenção do condomínio estabelece.</p></div>
-        </details>
-        <details class="duvida" name="duvidas">
-          <summary><span>Em quanto tempo a dívida de condomínio prescreve?</span><i aria-hidden="true"></i></summary>
-          <div class="duvida__r"><p>O Superior Tribunal de Justiça fixou o prazo de cinco anos para a cobrança de cotas condominiais (art. 206, § 5º, I, do Código Civil), contados do vencimento de cada parcela. Por isso, acompanhar os débitos antigos é parte da gestão.</p></div>
-        </details>
-        <details class="duvida" name="duvidas">
-          <summary><span>É preciso entrar na Justiça para cobrar?</span><i aria-hidden="true"></i></summary>
-          <div class="duvida__r"><p>Não necessariamente. Muitos casos se resolvem com notificação e acordo. Quando a via judicial é necessária, as contribuições previstas na convenção ou aprovadas em assembleia, e documentalmente comprovadas, podem ser cobradas diretamente por execução (CPC, art. 784, X).</p></div>
-        </details>
-        <details class="duvida" name="duvidas">
-          <summary><span>O imóvel pode ser penhorado mesmo sendo o único da família?</span><i aria-hidden="true"></i></summary>
-          <div class="duvida__r"><p>A lei do bem de família (Lei nº 8.009/1990, art. 3º, IV) abre exceção para dívidas de contribuições devidas em função do próprio imóvel, o que inclui as taxas de condomínio. Cada processo, porém, tem suas particularidades.</p></div>
-        </details>
-        <details class="duvida" name="duvidas">
-          <summary><span>O condômino inadimplente pode ser impedido de usar as áreas comuns?</span><i aria-hidden="true"></i></summary>
-          <div class="duvida__r"><p>O entendimento do Superior Tribunal de Justiça é que não. A cobrança deve seguir os meios previstos em lei, sem restringir o uso de áreas comuns nem expor o condômino a situação constrangedora.</p></div>
-        </details>
         <details class="duvida" name="duvidas">
           <summary><span>Qual a diferença entre demanda pontual e assessoria recorrente?</span><i aria-hidden="true"></i></summary>
           <div class="duvida__r"><p>A demanda pontual atende uma situação específica, como a cobrança de determinadas unidades. A assessoria recorrente acompanha a gestão de forma contínua, com orientação preventiva e acompanhamento das cobranças ao longo do tempo.</p></div>
@@ -491,11 +288,24 @@
   </div>
 </section>
 
-<!-- ============ DOBRA 8 · CONTATO ============ -->
+<!-- ============ OUTRAS ÁREAS ============ -->
+<nav class="sec sec--escuro outras" aria-labelledby="h-outras">
+  <div class="wrap">
+    <p class="sobre rv">Continue navegando</p>
+    <h2 id="h-outras" class="rv">Outras áreas de <em>atuação.</em></h2>
+    <ul class="outras__lista rv">
+      <li><a class="outra" href="/inadimplencia/"><b>Inadimplência</b><span>Quando agir, quais encargos a lei permite e o que a gestão pode organizar.</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="outra" href="/recuperacao-de-credito/"><b>Recuperação de crédito</b><span>Etapas da cobrança, documentos necessários e prazo de cinco anos.</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="outra" href="/assessoria-preventiva/"><b>Assessoria preventiva</b><span>O que o acompanhamento contínuo pode incluir na rotina do condomínio.</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="outra" href="/escritorio/"><b>O escritório</b><span>Trajetória, responsável e endereço do escritório em Belém.</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+    </ul>
+  </div>
+</nav>
+
 <section class="sec sec--claro contato" id="contato" aria-labelledby="h-contato">
   <div class="wrap">
     <div class="contato__intro">
-      <p class="sobre rv"><b>07</b> Contato</p>
+      <p class="sobre rv">Contato</p>
       <h2 id="h-contato" class="rv">Entenda como a atuação jurídica pode fazer parte <em>da gestão do condomínio.</em></h2>
       <p class="lead rv">Se o objetivo é conhecer melhor as possibilidades de acompanhamento jurídico, recuperação de crédito ou atuação preventiva, envie seus dados para que a equipe da Portella Neves entre em contato.</p>
     </div>
@@ -699,6 +509,6 @@
   </div>
 </dialog>
 
-<script src="/js/main.js?v=20261223-2" defer></script>
+<script src="/js/main.js?v=20261223-4" defer></script>
 </body>
 </html>

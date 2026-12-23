@@ -115,7 +115,7 @@
   }
 
   /* ---------- WhatsApp flutuante: aparece após o hero ---------- */
-  var flut = $('.wa-flut'), hero = $('.hero');
+  var flut = $('.wa-flut'), hero = $('.hero, .pg-topo');
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(function (ents) {
       flut.classList.toggle('is-on', !ents[0].isIntersecting);
@@ -496,25 +496,4 @@
     }
   }
 
-  /* ---------- Páginas de seção ----------
-     /recuperacao-de-credito/, /escritorio/ etc. usam o mesmo conteúdo da home.
-     Ao abrir uma delas (pelo menu, Google ou anúncio), leva o visitante direto à seção certa. */
-  var secoes = {
-    '/inadimplencia/': 'atuacao',
-    '/recuperacao-de-credito/': 'recuperacao',
-    '/assessoria-preventiva/': 'preventivo',
-    '/formatos-de-atuacao/': 'formatos',
-    '/escritorio/': 'escritorio'
-  };
-  /* endsWith: funciona também em prévias publicadas numa subpasta (ex.: GitHub Pages) */
-  var secaoDaPagina = Object.keys(secoes).filter(function (k) {
-    return location.pathname.slice(-k.length) === k;
-  }).map(function (k) { return secoes[k]; })[0];
-  if (secaoDaPagina && !location.hash) {
-    var alvo = document.getElementById(secaoDaPagina);
-    if (alvo) {
-      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-      alvo.scrollIntoView({ block: 'start' });
-    }
-  }
 })();
