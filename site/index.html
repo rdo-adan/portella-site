@@ -66,8 +66,64 @@
 <link rel="preload" href="/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v= força navegadores com cache a buscar a versão nova; troque a data a cada publicação -->
-<link rel="stylesheet" href="/css/style.css?v=20261221-2">
+<link rel="stylesheet" href="/css/style.css?v=20261223-1">
 
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Quais encargos podem ser cobrados sobre a taxa em atraso?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "O Código Civil (art. 1.336, § 1º) permite multa de até 2% sobre o débito e juros de mora previstos na convenção ou, se ela for omissa, de 1% ao mês, além da correção monetária. Os percentuais aplicáveis dependem do que a convenção do condomínio estabelece."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Em quanto tempo a dívida de condomínio prescreve?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "O Superior Tribunal de Justiça fixou o prazo de cinco anos para a cobrança de cotas condominiais (art. 206, § 5º, I, do Código Civil), contados do vencimento de cada parcela. Por isso, acompanhar os débitos antigos é parte da gestão."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "É preciso entrar na Justiça para cobrar?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Não necessariamente. Muitos casos se resolvem com notificação e acordo. Quando a via judicial é necessária, as contribuições previstas na convenção ou aprovadas em assembleia, e documentalmente comprovadas, podem ser cobradas diretamente por execução (CPC, art. 784, X)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "O imóvel pode ser penhorado mesmo sendo o único da família?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A lei do bem de família (Lei nº 8.009/1990, art. 3º, IV) abre exceção para dívidas de contribuições devidas em função do próprio imóvel, o que inclui as taxas de condomínio. Cada processo, porém, tem suas particularidades."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "O condômino inadimplente pode ser impedido de usar as áreas comuns?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "O entendimento do Superior Tribunal de Justiça é que não. A cobrança deve seguir os meios previstos em lei, sem restringir o uso de áreas comuns nem expor o condômino a situação constrangedora."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Qual a diferença entre demanda pontual e assessoria recorrente?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A demanda pontual atende uma situação específica, como a cobrança de determinadas unidades. A assessoria recorrente acompanha a gestão de forma contínua, com orientação preventiva e acompanhamento das cobranças ao longo do tempo."
+   }
+  }
+ ]
+}
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -161,7 +217,8 @@
     <a href="/assessoria-preventiva/"><small>03</small>Assessoria preventiva</a>
     <a href="/formatos-de-atuacao/"><small>04</small>Formatos de atuação</a>
     <a href="/escritorio/"><small>05</small>O escritório</a>
-    <a href="#contato"><small>06</small>Contato</a>
+    <a href="#duvidas"><small>06</small>Dúvidas frequentes</a>
+    <a href="#contato"><small>07</small>Contato</a>
   </nav>
   <div class="menu__pe">
     <a class="btn btn--areia" href="#contato">Solicitar contato <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -189,8 +246,9 @@
       <p class="sobre h-a1"><span>Advocacia condominial <i>·</i> Belém/PA</span></p>
       <h1 id="h-hero" class="h-a2">Advocacia com atuação condominial para uma gestão mais <em>segura e&nbsp;estruturada.</em></h1>
       <p class="hero__sub h-a3">Cobrança e recuperação de crédito, assessoria jurídica preventiva e atuação em situações de inadimplência.</p>
-      <div class="hero__cta h-a4">
-        <a class="btn btn--areia" href="/inadimplencia/">Conheça nossa atuação <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <div class="hero__cta h-a4" role="group" aria-label="Por onde começar">
+        <a class="btn btn--areia" href="#recuperacao">Tenho valores em atraso <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--linha" href="#preventivo">Quero prevenir problemas</a>
       </div>
       <p class="hero__nota h-a5">Atuação extrajudicial e judicial, conforme a necessidade de cada caso.</p>
     </div>
@@ -273,6 +331,38 @@
         <h3>Atuação judicial</h3>
         <p>Quando a via judicial se mostra necessária, a demanda passa a ser conduzida de acordo com o contexto jurídico e documental do débito.</p>
       </article>
+    </div>
+
+    <div class="passos" data-passos>
+      <h3 class="passos__tit rv">Como a cobrança costuma avançar</h3>
+      <p class="passos__nota rv">Um roteiro geral. A ordem e as etapas usadas variam conforme cada débito.</p>
+      <ol class="passos__lista">
+        <li class="passo" data-fase="I">
+          <p class="passo__fase">Extrajudicial</p>
+          <h4>Levantamento do débito</h4>
+          <p>Conferência dos valores em aberto, da convenção e das atas que fixaram as contribuições.</p>
+        </li>
+        <li class="passo" data-fase="I">
+          <p class="passo__fase">Extrajudicial</p>
+          <h4>Notificação do condômino</h4>
+          <p>Comunicação formal do débito, com prazo para regularização ou contato.</p>
+        </li>
+        <li class="passo" data-fase="I">
+          <p class="passo__fase">Extrajudicial</p>
+          <h4>Tentativa de acordo</h4>
+          <p>Negociação dentro dos limites aprovados pelo condomínio, formalizada por escrito.</p>
+        </li>
+        <li class="passo" data-fase="II">
+          <p class="passo__fase">Judicial</p>
+          <h4>Ação de execução</h4>
+          <p>Sem acordo, as contribuições condominiais comprovadas podem ser cobradas por execução (CPC, art. 784, X).</p>
+        </li>
+        <li class="passo" data-fase="II">
+          <p class="passo__fase">Judicial</p>
+          <h4>Acompanhamento até o fim</h4>
+          <p>Condução do processo e informação periódica à gestão sobre cada andamento.</p>
+        </li>
+      </ol>
     </div>
 
     <p class="frase rv">O caminho depende da situação concreta — <em>não de uma fórmula única.</em></p>
@@ -411,11 +501,49 @@
   </div>
 </section>
 
-<!-- ============ DOBRA 7 · CONTATO ============ -->
+<!-- ============ DOBRA 7 · DÚVIDAS FREQUENTES ============ -->
+<section class="sec sec--areia duvidas" id="duvidas" aria-labelledby="h-duvidas">
+  <div class="wrap duvidas__grid">
+    <div class="duvidas__cab">
+      <p class="sobre rv"><b>06</b> Dúvidas frequentes</p>
+      <h2 id="h-duvidas" class="rv">Perguntas comuns de síndicos e <em>administradoras.</em></h2>
+      <p class="rv">Respostas gerais, de caráter informativo. A análise de cada situação depende dos documentos do condomínio.</p>
+      <a class="link-seta rv" href="#contato" data-topic="Dúvida jurídica">Enviar uma dúvida específica <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="duvidas__lista rv">
+        <details class="duvida" name="duvidas">
+          <summary><span>Quais encargos podem ser cobrados sobre a taxa em atraso?</span><i aria-hidden="true"></i></summary>
+          <div class="duvida__r"><p>O Código Civil (art. 1.336, § 1º) permite multa de até 2% sobre o débito e juros de mora previstos na convenção ou, se ela for omissa, de 1% ao mês, além da correção monetária. Os percentuais aplicáveis dependem do que a convenção do condomínio estabelece.</p></div>
+        </details>
+        <details class="duvida" name="duvidas">
+          <summary><span>Em quanto tempo a dívida de condomínio prescreve?</span><i aria-hidden="true"></i></summary>
+          <div class="duvida__r"><p>O Superior Tribunal de Justiça fixou o prazo de cinco anos para a cobrança de cotas condominiais (art. 206, § 5º, I, do Código Civil), contados do vencimento de cada parcela. Por isso, acompanhar os débitos antigos é parte da gestão.</p></div>
+        </details>
+        <details class="duvida" name="duvidas">
+          <summary><span>É preciso entrar na Justiça para cobrar?</span><i aria-hidden="true"></i></summary>
+          <div class="duvida__r"><p>Não necessariamente. Muitos casos se resolvem com notificação e acordo. Quando a via judicial é necessária, as contribuições previstas na convenção ou aprovadas em assembleia, e documentalmente comprovadas, podem ser cobradas diretamente por execução (CPC, art. 784, X).</p></div>
+        </details>
+        <details class="duvida" name="duvidas">
+          <summary><span>O imóvel pode ser penhorado mesmo sendo o único da família?</span><i aria-hidden="true"></i></summary>
+          <div class="duvida__r"><p>A lei do bem de família (Lei nº 8.009/1990, art. 3º, IV) abre exceção para dívidas de contribuições devidas em função do próprio imóvel, o que inclui as taxas de condomínio. Cada processo, porém, tem suas particularidades.</p></div>
+        </details>
+        <details class="duvida" name="duvidas">
+          <summary><span>O condômino inadimplente pode ser impedido de usar as áreas comuns?</span><i aria-hidden="true"></i></summary>
+          <div class="duvida__r"><p>O entendimento do Superior Tribunal de Justiça é que não. A cobrança deve seguir os meios previstos em lei, sem restringir o uso de áreas comuns nem expor o condômino a situação constrangedora.</p></div>
+        </details>
+        <details class="duvida" name="duvidas">
+          <summary><span>Qual a diferença entre demanda pontual e assessoria recorrente?</span><i aria-hidden="true"></i></summary>
+          <div class="duvida__r"><p>A demanda pontual atende uma situação específica, como a cobrança de determinadas unidades. A assessoria recorrente acompanha a gestão de forma contínua, com orientação preventiva e acompanhamento das cobranças ao longo do tempo.</p></div>
+        </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOBRA 8 · CONTATO ============ -->
 <section class="sec sec--claro contato" id="contato" aria-labelledby="h-contato">
   <div class="wrap">
     <div class="contato__intro">
-      <p class="sobre rv"><b>06</b> Contato</p>
+      <p class="sobre rv"><b>07</b> Contato</p>
       <h2 id="h-contato" class="rv">Entenda como a atuação jurídica pode fazer parte <em>da gestão do condomínio.</em></h2>
       <p class="lead rv">Se o objetivo é conhecer melhor as possibilidades de acompanhamento jurídico, recuperação de crédito ou atuação preventiva, envie seus dados para que a equipe da Portella Neves entre em contato.</p>
     </div>
@@ -573,7 +701,8 @@
         <p><a href="/recuperacao-de-credito/">Recuperação de crédito</a><br>
         <a href="/assessoria-preventiva/">Assessoria preventiva</a><br>
         <a href="/formatos-de-atuacao/">Formatos de atuação</a><br>
-        <a href="/escritorio/">O escritório</a></p>
+        <a href="/escritorio/">O escritório</a><br>
+        <a href="#duvidas">Dúvidas frequentes</a></p>
       </div>
     </div>
 
@@ -605,6 +734,6 @@
   </div>
 </dialog>
 
-<script src="/js/main.js?v=20261221-2" defer></script>
+<script src="/js/main.js?v=20261223-1" defer></script>
 </body>
 </html>

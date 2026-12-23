@@ -465,6 +465,37 @@
   var ano = $('[data-ano]');
   if (ano) ano.textContent = new Date().getFullYear();
 
+  /* ---------- Passo a passo da cobrança ----------
+     O trilho se preenche conforme a rolagem; cada etapa acende quando o trilho chega nela.
+     Com "reduzir movimento", tudo aparece já preenchido. */
+  var passos = document.querySelector('[data-passos]');
+  if (passos) {
+    var lista = passos.querySelector('.passos__lista');
+    var itens = [].slice.call(passos.querySelectorAll('.passo'));
+    var reduzMov = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var pedido = false;
+    var atualizaPassos = function () {
+      pedido = false;
+      var r = lista.getBoundingClientRect(), vh = window.innerHeight;
+      /* começa quando o topo da lista passa de 80% da tela e termina quando o fim chega a 55% */
+      var p = (vh * 0.8 - r.top) / (r.height + vh * 0.25);
+      p = Math.max(0, Math.min(1, p));
+      passos.style.setProperty('--p', p.toFixed(3));
+      itens.forEach(function (li, i) {
+        li.classList.toggle('ativo', p >= i / itens.length + 0.02 || p === 1);
+      });
+    };
+    if (reduzMov) {
+      passos.style.setProperty('--p', '1');
+      itens.forEach(function (li) { li.classList.add('ativo'); });
+    } else {
+      var agenda = function () { if (!pedido) { pedido = true; requestAnimationFrame(atualizaPassos); } };
+      window.addEventListener('scroll', agenda, { passive: true });
+      window.addEventListener('resize', agenda);
+      atualizaPassos();
+    }
+  }
+
   /* ---------- Páginas de seção ----------
      /recuperacao-de-credito/, /escritorio/ etc. usam o mesmo conteúdo da home.
      Ao abrir uma delas (pelo menu, Google ou anúncio), leva o visitante direto à seção certa. */
