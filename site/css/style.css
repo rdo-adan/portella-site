@@ -553,7 +553,8 @@ p { margin: 0 0 1.15em; text-wrap: pretty; }
 }
 .js:not(.rv-fallback) .fluxo__elo:not(.is-in) .fluxo__traco { clip-path: inset(-8px 100% -8px -8px); }
 
-.recup__cta { text-align: center; margin-top: 44px; }
+.sec__cta { text-align: center; margin-top: 44px; }
+.esc .sec__cta { margin-top: clamp(56px, 7vw, 88px); }
 
 /* ---------- Passo a passo da cobrança ----------
    Trilho horizontal (vertical no celular) que se preenche conforme a rolagem (--p, de 0 a 1).
@@ -759,6 +760,20 @@ p { margin: 0 0 1.15em; text-wrap: pretty; }
 .js:not(.rv-fallback) [data-io]:not(.is-in) .regua--pontual::before { opacity: 0; }
 .regua__leg { font: italic 400 1.05rem/1.3 var(--serif) !important; color: var(--txt); margin: 12px 0 0 !important; }
 .fmt__card--pontual .regua__leg { text-align: center; }
+/* ação do cartão: fio superior + texto curto; a seta avança e o fio se preenche no hover */
+.fmt__acao {
+  position: relative; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  margin-top: auto; padding-top: 22px;
+  font: 500 .7rem/1.4 var(--sans); letter-spacing: .18em; text-transform: uppercase;
+  color: var(--fg); text-decoration: none;
+}
+.fmt__card .regua__leg { margin-bottom: 40px !important; }
+.fmt__acao::before, .fmt__acao::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; }
+.fmt__acao::before { background: var(--tick); }
+.fmt__acao::after { background: var(--tag); transform: scaleX(0); transform-origin: left; transition: transform .6s var(--ease); }
+.fmt__acao:hover::after, .fmt__acao:focus-visible::after { transform: scaleX(1); }
+.fmt__acao .ico { color: var(--tag); transition: transform .4s var(--ease); }
+.fmt__acao:hover .ico { transform: translateX(5px); }
 
 .fmt__chave { position: relative; text-align: center; margin-top: clamp(80px, 9vw, 128px); padding-top: 64px; }
 .fmt__chave::before {
@@ -888,12 +903,38 @@ p { margin: 0 0 1.15em; text-wrap: pretty; }
   max-width: 52ch; margin: 0 auto !important; text-align: center;
   color: #B5AFA4 !important; font-size: 1rem; line-height: 1.62;
 }
-.canais li { display: flex; align-items: flex-start; gap: 18px; padding: 20px 0; border-top: 1px solid var(--linha); color: var(--fg); line-height: 1.5; }
+.canais li { border-top: 1px solid var(--linha); color: var(--fg); line-height: 1.5; }
 .canais li:last-child { border-bottom: 1px solid var(--linha); }
-.canais .ico { width: 22px; height: 22px; color: var(--acc); margin-top: 3px; }
+/* cada canal é uma linha inteira clicável: fundo que corre da esquerda, como nos botões */
+.canal {
+  position: relative; isolation: isolate; display: flex; align-items: center; gap: 18px;
+  padding: 18px 14px 18px 0; text-decoration: none; color: var(--fg);
+  transition: padding-left .5s var(--ease);
+}
+.canal::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(186,172,142,.16);
+  transform: scaleX(0); transform-origin: right center; transition: transform .6s var(--ease);
+}
+a.canal:hover, a.canal:focus-visible { padding-left: 14px; }
+a.canal:hover::before, a.canal:focus-visible::before { transform: scaleX(1); transform-origin: left center; }
+.canal__ico {
+  flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
+  border: 1px solid var(--linha); color: var(--acc); transition: background-color .4s var(--ease), color .4s var(--ease), border-color .4s;
+}
+.canal__ico .ico { width: 20px; height: 20px; }
+a.canal:hover .canal__ico { background: var(--ink); border-color: var(--ink); color: var(--sand); }
+.canal__txt { flex: 1; min-width: 0; }
 .canais small { display: block; margin-bottom: 4px; font: 500 .64rem/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--acc); }
-.canais a { font: 300 1.3rem/1.25 var(--serif); text-decoration: none; color: var(--fg); transition: color .3s; overflow-wrap: anywhere; }
-.canais a:hover { color: var(--acc); }
+.canal__txt b { display: block; font: 300 1.3rem/1.25 var(--serif); overflow-wrap: anywhere; }
+.canal__acao {
+  flex: none; display: inline-flex; align-items: center; gap: 8px;
+  font: 500 .66rem/1 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--acc);
+}
+.canal__acao .ico { width: 16px; height: 16px; transition: transform .4s var(--ease); }
+a.canal:hover .canal__acao .ico { transform: translateX(4px); }
+.canal--fixo { padding-block: 18px; align-items: flex-start; }
+.canal--fixo .canal__txt { padding-top: 2px; }
+@media (max-width: 420px) { .canal__acao { font-size: 0; gap: 0; } .canal__acao .ico { width: 18px; height: 18px; } }
 
 /* mapa do escritório: largura toda da seção, moldura fina e o botão "Como chegar"
    apoiado no canto, na mesma lógica da placa dos "11 anos" */
@@ -1046,14 +1087,21 @@ p { margin: 0 0 1.15em; text-wrap: pretty; }
 .wa-flut {
   position: fixed; right: clamp(16px, 2.4vw, 28px); bottom: calc(clamp(16px, 2.4vw, 28px) + env(safe-area-inset-bottom)); z-index: 40;
   width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center;
-  background: var(--ink); color: var(--sand); border: 1px solid rgba(186,172,142,.55);
+  background: var(--ink); color: var(--sand); border: 1px solid rgba(186,172,142,.55); text-decoration: none;
   box-shadow: 0 14px 30px -12px rgba(0,0,0,.5);
   opacity: 0; transform: translateY(14px); pointer-events: none;
   transition: opacity .4s, transform .4s var(--ease), background .3s, color .3s;
 }
 .wa-flut.is-on { opacity: 1; transform: none; pointer-events: auto; }
 .wa-flut:hover { background: var(--sand); color: var(--ink); }
-.wa-flut svg { width: 26px; height: 26px; }
+.wa-flut svg { width: 26px; height: 26px; grid-area: 1 / 1; }
+.wa-flut__txt { display: none; }
+@media (hover: hover) and (min-width: 761px) {
+  .wa-flut { width: auto; min-width: 56px; border-radius: 28px; grid-template-columns: 26px 0fr; gap: 0; padding: 0 14px; transition: opacity .4s, transform .4s var(--ease), background .3s, color .3s, grid-template-columns .5s var(--ease), gap .5s var(--ease), padding .5s var(--ease); }
+  .wa-flut__txt { display: block; overflow: hidden; white-space: nowrap; font: 500 .7rem/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; }
+  .wa-flut svg { grid-area: auto; }
+  .wa-flut:hover, .wa-flut:focus-visible { grid-template-columns: 26px 1fr; gap: 12px; padding: 0 22px 0 16px; }
+}
 .menu-aberto .wa-flut { opacity: 0; pointer-events: none; }
 
 .priv { border: 0; padding: 0; width: min(560px, calc(100% - 32px)); max-height: calc(100% - 32px); background: var(--paper); color: var(--ink); box-shadow: 0 40px 100px rgba(0,0,0,.5); }

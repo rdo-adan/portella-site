@@ -66,7 +66,7 @@
 <link rel="preload" href="/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v= força navegadores com cache a buscar a versão nova; troque a data a cada publicação -->
-<link rel="stylesheet" href="/css/style.css?v=20261223-1">
+<link rel="stylesheet" href="/css/style.css?v=20261223-2">
 
 <script type="application/ld+json">
 {
@@ -310,7 +310,7 @@
     </div>
 
     <p class="frase rv">O caminho depende da situação concreta — <em>não de uma fórmula única.</em></p>
-    <div class="recup__cta rv">
+    <div class="sec__cta rv">
       <a class="link-seta" href="#contato" data-topic="Recuperação de crédito">Conheça a atuação em recuperação de crédito <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
@@ -356,6 +356,9 @@
   </div>
   <div class="wrap">
     <p class="frase rv">Antes de apagar o incêndio, existe a possibilidade de <em>prevenir.</em></p>
+    <div class="sec__cta rv">
+      <a class="link-seta" href="#contato" data-topic="Assessoria preventiva">Conversar sobre assessoria preventiva <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
   </div>
 </section>
 
@@ -375,6 +378,7 @@
           <i style="--x:34%;--i:0"></i><i style="--x:66%;--i:1"></i>
         </div>
         <p class="regua__leg" aria-hidden="true">uma demanda</p>
+        <a class="fmt__acao" href="#contato" data-topic="Demanda pontual">Solicitar contato para uma demanda <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </article>
 
       <article class="fmt__card fmt__card--rec rv" data-io>
@@ -386,6 +390,7 @@
           <i style="--x:9%;--i:0"></i><i style="--x:30%;--i:1"></i><i style="--x:50%;--i:2"></i><i style="--x:71%;--i:3"></i><i style="--x:91%;--i:4"></i>
         </div>
         <p class="regua__leg" aria-hidden="true">a rotina da gestão</p>
+        <a class="fmt__acao" href="#contato" data-topic="Assessoria recorrente">Conhecer a assessoria recorrente <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </article>
     </div>
 
@@ -442,6 +447,9 @@
       <span class="assina__sub">Advocacia</span>
       <p class="assina__lema">Advocacia com atuação condominial.</p>
     </div>
+    <div class="sec__cta rv">
+      <a class="btn btn--linha" href="#contato">Falar com o escritório <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
   </div>
 </section>
 
@@ -495,24 +503,36 @@
     <div class="contato__meios">
       <ul class="canais rv">
         <li>
-          <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>
-          <span><small>Telefone</small><a href="tel:+559131211616">(91) 3121-1616</a></span>
+          <a class="canal" href="tel:+559131211616">
+            <span class="canal__ico"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></span>
+            <span class="canal__txt"><small>Telefone</small><b>(91) 3121-1616</b></span>
+            <span class="canal__acao">Ligar <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
         </li>
         <li>
-          <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>
-          <span><small>WhatsApp</small><a href="https://wa.me/5591984033430" target="_blank" rel="noopener" data-wa>(91) 98403-3430</a></span>
+          <a class="canal" href="https://wa.me/5591984033430" target="_blank" rel="noopener" data-wa>
+            <span class="canal__ico"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></span>
+            <span class="canal__txt"><small>WhatsApp</small><b>(91) 98403-3430</b></span>
+            <span class="canal__acao">Conversar <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
         </li>
         <li>
-          <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>
-          <span><small>WhatsApp</small><a href="https://wa.me/559181112848" target="_blank" rel="noopener">(91) 8111-2848</a></span>
+          <a class="canal" href="https://wa.me/559181112848" target="_blank" rel="noopener">
+            <span class="canal__ico"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></span>
+            <span class="canal__txt"><small>WhatsApp</small><b>(91) 8111-2848</b></span>
+            <span class="canal__acao">Conversar <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
         </li>
         <li>
-          <svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>
-          <span><small>E-mail</small><a href="mailto:contato@portellaneves.com">contato@portellaneves.com</a></span>
+          <a class="canal" href="mailto:contato@portellaneves.com">
+            <span class="canal__ico"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg></span>
+            <span class="canal__txt"><small>E-mail</small><b>contato@portellaneves.com</b></span>
+            <span class="canal__acao">Escrever <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
         </li>
-        <li>
-          <svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>
-          <span><small>Endereço</small>Av. Senador Lemos, 435, Sala 402<br>Ed. Village Boulevard — Belém/PA</span>
+        <li class="canal canal--fixo">
+          <span class="canal__ico"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></span>
+          <span class="canal__txt"><small>Endereço</small>Av. Senador Lemos, 435, Sala 402<br>Ed. Village Boulevard — Belém/PA</span>
         </li>
       </ul>
 
@@ -592,7 +612,7 @@
           <input id="f-site" name="website" type="text" tabindex="-1" autocomplete="off">
         </div>
 
-        <button class="btn btn--areia btn--bloco" type="submit">Solicitar contato <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button class="btn btn--areia btn--bloco" type="submit"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg> Solicitar contato pelo WhatsApp</button>
         <p class="form__micro">Seus dados serão utilizados apenas para o contato relacionado à solicitação enviada.</p>
         <p class="form__como">O envio abre o WhatsApp do escritório com a mensagem já preenchida. <button type="button" class="linkish" data-priv>Política de privacidade</button></p>
       </form>
@@ -662,6 +682,7 @@
 <!-- WhatsApp flutuante -->
 <a class="wa-flut" href="https://wa.me/5591984033430" target="_blank" rel="noopener" data-wa aria-label="Conversar com o escritório pelo WhatsApp">
   <svg aria-hidden="true"><use href="#i-wa"/></svg>
+  <span class="wa-flut__txt" aria-hidden="true">Fale pelo WhatsApp</span>
 </a>
 
 <!-- Política de privacidade -->
@@ -678,6 +699,6 @@
   </div>
 </dialog>
 
-<script src="/js/main.js?v=20261223-1" defer></script>
+<script src="/js/main.js?v=20261223-2" defer></script>
 </body>
 </html>
