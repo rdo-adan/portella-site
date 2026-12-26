@@ -349,11 +349,20 @@
   var assunto = $('.form__assunto'), assuntoLbl = $('[data-topic-label]');
   var topico = '';
 
+  /* assunto: vem do botão clicado (data-topic) ou, sem isso, das opções do próprio formulário */
+  var assuntoOpcoes = $('[data-campo-assunto]');
   function setTopico(t) {
     topico = t || '';
     assunto.hidden = !topico;
     assuntoLbl.textContent = topico;
+    if (assuntoOpcoes) {
+      assuntoOpcoes.hidden = !!topico;
+      $$('input', assuntoOpcoes).forEach(function (i) { i.checked = false; });
+    }
   }
+  if (assuntoOpcoes) $$('input', assuntoOpcoes).forEach(function (i) {
+    i.addEventListener('change', function () { if (i.checked) topico = i.value; });
+  });
   $$('[data-topic]').forEach(function (a) { a.addEventListener('click', function () { setTopico(a.getAttribute('data-topic')); }); });
   $('[data-topic-clear]').addEventListener('click', function () { setTopico(''); });
 
