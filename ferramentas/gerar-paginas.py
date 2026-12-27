@@ -95,7 +95,11 @@ for nome, resumo in PAGINAS.items():
     bloco_ld = f'<!-- migalhas-ld -->\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n<!-- /migalhas-ld -->\n'
     head = re.sub(r"<!-- migalhas-ld -->.*?<!-- /migalhas-ld -->\n", "", head, flags=re.S)
     head = head.replace("</head>", bloco_ld + "</head>")
-    novo = head + topo + frag + "\n" + post
+    # âncoras do menu e do rodapé que não existem nesta página levam à home
+    ids = set(re.findall(r'\bid="([\w-]+)"', topo + frag + post))
+    def ancora(html):
+        return re.sub(r'href="#([\w-]+)"', lambda m: m.group(0) if m.group(1) in ids else f'href="/#{m.group(1)}"', html)
+    novo = head + ancora(topo) + frag + "\n" + ancora(post)
     if novo != atual:
         p.write_text(novo, encoding="utf-8"); print("gerada:", p.relative_to(RAIZ))
 
